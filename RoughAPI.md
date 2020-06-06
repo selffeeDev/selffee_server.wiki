@@ -14,6 +14,12 @@
 
 > * [/main 메인화면 불러오기](main)
 > * [/search 검색 하기](search)
-> * [/search 검색 하기](search)
-> * [/search 검색 하기](search)
-> * [/search 검색 하기](search)
+> * [좋아요 하기](search)
+> * [찜 하기](search)
+> * [레시피 불러오기](search)
+> * [마이페이지 불러오기](search)
+> * [레시피 쓰기](search)
+> * [내가 쓴 레시피 불러오기](search)
+> * [좋아요 취소하기](search)
+> * [찜 취소하기](search)
+
