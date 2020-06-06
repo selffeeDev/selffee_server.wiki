@@ -12,4 +12,5 @@
 | /recipe/cancelScrap?recipeIdx={recipeIdx}                   | UPDATE   | 찜 취소하기         |
 
 
-> [/main](main)
+> * [/main](main)
+> * [/search?keyword={keyword}][검색 하기]
