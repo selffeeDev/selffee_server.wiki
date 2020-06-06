@@ -12,14 +12,14 @@
 | /recipe/cancelScrap?recipeIdx={recipeIdx}                   | UPDATE   | 찜 취소하기         |
 
 
-> * [/main 메인화면 불러오기](main)
-> * [/search 검색 하기](search)
-> * [좋아요 하기](like)
-> * [찜 하기](scrap)
-> * [레시피 불러오기](getRecipe)
-> * [마이페이지 불러오기](getmyPage)
-> * [레시피 쓰기](recipe)
-> * [내가 쓴 레시피 불러오기](getrecipe)
-> * [좋아요 취소하기](cancellike)
-> * [찜 취소하기](cancelscrap)
+> * ['/main' - 메인화면 불러오기](main)
+> * ['/search?keyword={keyword}' - 검색 하기](search)
+> * ['/recipe/like?recipeIdx={recipeIdx}'-좋아요 하기](like)
+> * ['/recipe/scrap?recipeIdx={recipeIdx}' - 찜 하기](scrap)
+> * ['/recipe?recipeIdx={recipeIdx}' - 레시피 불러오기](getRecipe)
+> * ['/users/myPage?category={category}'-마이페이지 불러오기](getmyPage)
+> * ['/recipe'-레시피 쓰기](recipe)
+> * ['/users/myRecipe?recipeIdx={recipeIdx}'-내가 쓴 레시피 불러오기](getrecipe)
+> * ['/recipe/cancelLike?recipeIdx={recipeIdx}'-좋아요 취소하기](cancellike)
+> * ['/recipe/cancelScrap?recipeIdx={recipeIdx}'-찜 취소하기](cancelscrap)
 
