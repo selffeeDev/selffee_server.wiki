@@ -13,4 +13,4 @@
 
 
 > * [/main](main)
-> * [/search?keyword={keyword}](검색 하기)
+> * [/search](검색 하기)
