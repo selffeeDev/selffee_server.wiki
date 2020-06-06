@@ -1,26 +1,26 @@
 |메소드|경로|설명|
 |------|---|---|
-|GET|/recipe?recipeIdx={recipeIdx}|레시피 불러오기|
+|GET|/users/myRecipe?recipeIdx={recipeIdx}|내가 쓴 레시피 불러오기|
 
 
 ## 응답바디
-### 레시피 검색 성공
+### 내가 쓴 레시피 검색 성공
 ```
 {
     "success": true,
     "message": "검색 성공",
     "data": [
         {
-            "recipeIdx": 4,
-            "recipeTitle": "둘이 먹다가 셋이 죽는 샌드위치",
-            "recipeDesc": "겁나게 맛있는 샌드위치",
-            "recipeTime": "20",
-            "recipeDoc": "그 찐따같던 샌드위치가 맞냐..?",
-            "likes": 13,
-            "scraps": -2,
-            "createAt": "2020-06-07 05:06:22",
-            "recipeThumbnail": "https://simjus3.s3.ap-northeast-2.amazonaws.com/1591473981885.jpg",
-            "recipeHashtags": "#샌드위치#존맛탱#창조살인"
+            "recipeIdx": 1,
+            "recipeTitle": "청포도로테스트",
+            "recipeDesc": "청포도",
+            "recipeTime": "30",
+            "recipeDoc": "안녕하세요~청포도 존맛탱~",
+            "likes": 36,
+            "scraps": 10,
+            "createAt": "2020-06-05 15:00:00",
+            "recipeThumbnail": null,
+            "recipeHashtags": "#청포도 #스무디"
         }
     ]
 }
