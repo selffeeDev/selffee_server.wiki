@@ -13,4 +13,4 @@
 
 
 > * [/main](main)
-> * [/search](검색 하기)
+> * [/search](search)
