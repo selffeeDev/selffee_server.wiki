@@ -12,5 +12,5 @@
 | /recipe/cancelScrap?recipeIdx={recipeIdx}                   | UPDATE   | 찜 취소하기         |
 
 
-> * [/main](main)
-> * [/search](search)
+> * [/main 메인화면 불러오기](main)
+> * [/search 검색 하기](search)
