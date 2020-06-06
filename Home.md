@@ -1,5 +1,5 @@
 Welcome to the selffee_server wiki!
 
-URI : 
+URI : 13.209.182.154:3724
 
 * [Rough API](RoughAPI)
