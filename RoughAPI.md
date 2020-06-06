@@ -11,3 +11,5 @@
 | /recipe/cancelLike?recipeIdx={recipeIdx}                    | UPDATE   | 좋아요 취소하기         |
 | /recipe/cancelScrap?recipeIdx={recipeIdx}                   | UPDATE   | 찜 취소하기         |
 
+
+> [/main](main)
